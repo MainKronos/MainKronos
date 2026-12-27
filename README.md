@@ -24,16 +24,16 @@
 
 <!-- BEGIN ACTIVITY -->
 
+### 🔓 [Sonarr-AnimeDownloader](https://github.com/MainKronos/Sonarr-AnimeDownloader)
+> It is a Docker Container that uses Sonarr to download anime from AnimeWorld site (ITALY).
+- 📌 [Merge pull request #187 from MainKronos/dev](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/128ba6839ea8237296d431c76a13a2d1fed4342f)
+- 📌 [Merge pull request #184 from Hooteo/main](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/56da95873e7bb23269484130881d7b2bead22c7a)
+- 📌 [Aggiorna l'immagine del Docker a 'ghcr.io/mainkronos/anime_downloader:latest'](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/d444473b705006bae9833d32ba49a56d9319169e)
 ### 🔓 [MainKronos](https://github.com/MainKronos/MainKronos)
 > My GitHub Profile README.
 - 📌 [Update README.md](https://github.com/MainKronos/MainKronos/commit/16203d756a365ee1dea8eb7ffa1c28c9c031e49d)
 - 📌 [Update Python setup action to version 7](https://github.com/MainKronos/MainKronos/commit/b8d740fc9b2d73c516d01ccfa3f9ab0d5d4756cf)
 - 📌 [Update Python version and enable pip caching](https://github.com/MainKronos/MainKronos/commit/9117f9ea2eb7fe9958ac8d0d8d64a8e968ea001d)
-### 🔓 [Sonarr-AnimeDownloader](https://github.com/MainKronos/Sonarr-AnimeDownloader)
-> It is a Docker Container that uses Sonarr to download anime from AnimeWorld site (ITALY).
-- 📌 [Merge pull request #179 from MainKronos/dev](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/3ecf1b9b2dd006bcc98759eceb672e4b71809b4c)
-- 📌 [Merge pull request #176 from mr-brune/dev](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/16502db2e30e41a210fa1fe68599805c12cb8106)
-- 📌 [Merge pull request #173 from Ridoku-sennin/feat/stagioni-splittate](https://github.com/MainKronos/Sonarr-AnimeDownloader/commit/74a8811256f594b5bb3008465d909c265970d8a0)
 ### 🔒 [VoidHex](https://github.com/MainKronos/VoidHex)
 > None
 - 📌 [starting point](https://github.com/MainKronos/VoidHex/commit/3344274827ab0cf48cdef6aa3655b83f6289e027)
@@ -88,7 +88,7 @@
 
 <!-- BEGIN QUOTE -->
 
-<img align='center' src='res/quote.svg?1798273175.767818' width='100%'>
+<img align='center' src='res/quote.svg?1798359953.158665' width='100%'>
 
 <!-- END QUOTE -->
 
