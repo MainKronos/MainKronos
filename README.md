@@ -88,7 +88,7 @@
 
 <!-- BEGIN QUOTE -->
 
-<img align='center' src='res/quote.svg?1798707740.4318063' width='100%'>
+<img align='center' src='res/quote.svg?1798795628.8403206' width='100%'>
 
 <!-- END QUOTE -->
 
